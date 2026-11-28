@@ -1,0 +1,40 @@
+{
+  "version": "presentation-draw-v1",
+  "network": "drand quicknet",
+  "chainHash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+  "publicKey": "83cf0f2896adee7eb8b5f01fcad3912212c437e0073e911fb90022d3e760183c8c4b450b6a0a6c3ac6a5776a2d1064510d1fec758c921cc22b0e17e63aaf4bcb5ed66304de9cf809bd274ca73bab4af5a6e9c76a4bc09e76eae8991ef5ece45a",
+  "round": 34360612,
+  "drawTime": "2026-11-28T17:00:00Z",
+  "teams": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T8",
+    "T9",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14",
+    "T15"
+  ],
+  "sessions": [
+    {
+      "date": "2026-12-10",
+      "capacity": 5
+    },
+    {
+      "date": "2026-12-17",
+      "capacity": 5
+    },
+    {
+      "date": "2026-12-24",
+      "capacity": 5
+    }
+  ],
+  "algorithm": "SHA-256(UTF-8(lowercase_hex_randomness + \":\" + team_id)); sort ascending by full lowercase hexadecimal hash, then by ASCII team_id; assign consecutive blocks of 5 to sessions in listed order; rank determines presentation order."
+}
